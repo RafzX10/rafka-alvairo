@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rafkaalvairo.github.io/rafka-alvairo/sitemap.xml
+Sitemap: https://rafzx10.github.io/rafka-alvairo/sitemap.xml
